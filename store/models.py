@@ -7,7 +7,7 @@ class Product(models.Model):
     price = models.DecimalField(max_digits=8, decimal_places=2)
     description = models.TextField(blank=True)
     emoji = models.CharField(max_length=8, default="👗")
-    image = models.CharField(max_length=100, blank=True)
+    image = models.ImageField(upload_to='products/', blank=True, null=True)  # Updated field image = models.CharField(max_length=100, blank=True)
 
     def __str__(self):
         return self.name
