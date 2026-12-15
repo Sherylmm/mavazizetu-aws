@@ -1,5 +1,18 @@
 import os
 
+from pathlib import Path
+
+# Define the base directory of the project.
+# BASE_DIR points to the root directory of the Django project.
+BASE_DIR = Path(__file__).resolve().parent.parent
+
+## URL prefix for serving media files (uploaded by users).
+MEDIA_URL = '/media/'
+
+# Directory where uploaded media files will be stored.
+# This is a subdirectory named 'media' inside the BASE_DIR.
+MEDIA_ROOT = os.path.join(BASE_DIR, 'media')
+
 """
 Django settings for config project.
 
@@ -14,8 +27,7 @@ https://docs.djangoproject.com/en/5.2/ref/settings/
 
 from pathlib import Path
 
-# Build paths inside the project like this: BASE_DIR / 'subdir'.
-BASE_DIR = Path(__file__).resolve().parent.parent
+
 
 
 # Quick-start development settings - unsuitable for production
