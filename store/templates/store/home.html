@@ -7,7 +7,9 @@
   {% for p in products %}
   <a class="card" data-name="{{ p.name|lower }}" href="{% url 'detail' p.pk %}">
     {% if p.image %}
-      <img class="photo" src="{% static 'store/images/'|add:p.image %}" alt="{{ p.name }}">
+      <!-- <img class="photo" src="{% static 'store/images/'|add:p.image %}" alt="{{ p.name }}"> -->
+       <!-- #Display image from media folder instead of static folder -->
+      <img class="photo" src="/media/{{ p.image }}" alt="{{ p.name }}"> 
     {% else %}
       <div class="pic">{{ p.emoji }}</div>
     {% endif %}
