@@ -350,3 +350,13 @@ By comparing AWS and Azure, the project provided practical insight into multi-cl
 
 
 **Project Focus:** Cloud Computing | Microsoft Azure | AWS | Docker | Django | Linux | Networking | Cloud Security | Multi-Cloud Deployment
+
+## Author
+
+**Author:** Clifford Karimi
+
+Cloud  Enthusiast | IT Support Specialist | Aspiring Cloud Network Engineer
+
+**Areas of Focus:** Microsoft Azure, AWS, Docker, Linux, Networking and Cloud Security.
+
+**GitHub:** [@codekarimi](https://github.com/0xByteKarimi)
